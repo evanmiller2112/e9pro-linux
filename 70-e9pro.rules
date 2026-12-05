@@ -1,0 +1,3 @@
+# Solakaka / Yuan Da Xin E9 PRO mouse (Elan 04f3:026e / 04f3:026f) - allow WebHID access for the logged-in user
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="04f3", ATTRS{idProduct}=="026e", MODE="0660", TAG+="uaccess"
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="04f3", ATTRS{idProduct}=="026f", MODE="0660", TAG+="uaccess"
