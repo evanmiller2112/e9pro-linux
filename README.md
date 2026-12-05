@@ -55,6 +55,12 @@ done
 
 You should see mode `660` and a `user:<you>:rw-` ACL entry.
 
+## Tested on
+
+- Bazzite 45 (Fedora 45 Kinoite base), kernel 7.3
+- Chromium 158 (Flatpak `org.chromium.Chromium`)
+- Mouse connected over USB as `04f3:026f`. The web driver connected and could configure the mouse.
+
 ## Notes
 
 - **Flatpak browsers:** The Flatpak builds of Chromium and Ungoogled Chromium have `devices=all`
